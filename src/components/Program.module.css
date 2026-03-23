@@ -1,0 +1,23 @@
+.section { background: #fff; }
+.list { display: flex; flex-direction: column; position: relative; }
+.list::before {
+  content: ''; position: absolute; left: 28px; top: 0; bottom: 0;
+  width: 2px; background: linear-gradient(180deg, var(--green), var(--blue)); border-radius: 2px;
+}
+.item { display: flex; align-items: flex-start; gap: 20px; padding: 20px 0; position: relative; }
+.num {
+  width: 56px; height: 56px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Baloo 2', cursive; font-size: 1.2rem; font-weight: 800;
+  flex-shrink: 0; position: relative; z-index: 1; border: 3px solid #fff;
+}
+.n1 { background: var(--light-green);  color: #15803D; }
+.n2 { background: var(--light-blue);   color: #1D4ED8; }
+.n3 { background: var(--light-yellow); color: #92400E; }
+.n4 { background: #FEE2E2; color: #B91C1C; }
+.n5 { background: #F3E8FF; color: #7C3AED; }
+.n6 { background: var(--light-orange); color: #9A3412; }
+.n7 { background: var(--light-green);  color: #15803D; }
+.n8 { background: var(--yellow); color: var(--dark); }
+.body h4 { font-family: 'Baloo 2', cursive; font-weight: 700; font-size: 1.05rem; margin-bottom: 4px; }
+.body p  { color: #64748B; font-size: 0.9rem; }
