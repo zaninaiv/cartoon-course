@@ -1,4 +1,4 @@
-import React from 'react'  //
+import React from 'react'
 import { useRevealAll } from '../hooks/useReveal'  // ✅
 import styles from './ForWhom.module.css'
 
