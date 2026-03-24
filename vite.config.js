@@ -1,7 +1,7 @@
-import { defineConfig } from 'vite';
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
 
-// Конфиг Vite для GitHub Pages
 export default defineConfig({
-// root можно не указывать, по умолчанию '.'
-base: '/cartoon-course/', // ВАЖНО: имя репозитория c учётом регистра
-});
+  base: '/cartoon-course/',  // ← Имя репозитория на GitHub
+  plugins: [react()],        // ← Обязательно для React!
+})

@@ -1,4 +1,4 @@
-import React from 'react'  // ✅ Добавь это!
+import React from 'react'
 // ... остальные импорты
 import { useRevealAll } from './hooks/useReveal'
 import Navbar   from './components/Navbar'
